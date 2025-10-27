@@ -249,9 +249,7 @@ def set_current(name):
 def get_supported_languages():
     """Return the list of supported language.
     """
-    if getattr(PARSER, 'filename', None):
-        return list(sorted(lang for lang in PARSER.sections()))
-    return list(sorted(DEFAULT.keys()))
+    return list(DEFAULT.keys())
 
 
 def get_translated_text(key):
